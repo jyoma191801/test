@@ -29,8 +29,8 @@ public final class Test extends JavaPlugin implements Listener {
             event.getPlayer().sendMessage("서버에 오신 것을 환영합니다! 사과를 1개 드렸습니다.");
         }
         if (event.getPlayer().hasPlayedBefore()) {
-            event.getPlayer().getInventory().addItem(new ItemStack(Material.GOLDEN_APPLE, 1));
-            event.getPlayer().sendMessage("서버에 다시 오신 것을 환영합니다! 황금사과를 1개 드렸습니다.");
+            event.getPlayer().getInventory().addItem(new ItemStack(Material.ENCHANTED_GOLDEN_APPLE, 1));
+            event.getPlayer().sendMessage("서버에 다시 오신 것을 환영합니다! 인첸트된황금사과를 1개 드렸습니다.");
         }
     }
 }
